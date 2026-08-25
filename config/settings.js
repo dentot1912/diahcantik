@@ -49,7 +49,7 @@ const GALLERY_PHOTOS = [
   { file: "assets/images1.jpeg", caption: "still my favorite person, like, always and forever." },
   { file: "assets/images2.jpeg", caption: "still my favorite person, like, always and forever." },
   { file: "assets/images3.jpeg", caption: "still my favorite person, like, always and forever." },
-  { file: "assets/images4.jpeg", caption: "still my favorite person, like, always and forever." },
+  { file: "assets/images5.jpeg", caption: "still my favorite person, like, always and forever." },
 ];
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
